@@ -17,6 +17,12 @@
 //     }
 //   },
 //   "onCreateCommand": "echo PS1='\"$ \"' >> ~/.bashrc", //Set Terminal Prompt to $
-//   "postAttachCommand": "git pull --all"  
+//   "postAttachCommand": "git pull --all"
 // }
 // DevContainer Reference: https://code.visualstudio.com/docs/remote/devcontainerjson-reference
+
+{
+  "name": "Playwright Dev",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:0-20",
+  "postCreateCommand": "npx playwright install --with-deps"
+}
